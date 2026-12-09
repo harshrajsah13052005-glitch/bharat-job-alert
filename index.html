@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bharat Job Alert - Government jobs, schemes, scholarships, admit cards and results in Hindi and English.">
+  <title>Bharat Job Alert | Jobs, Schemes & Education Updates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <span id="today"></span>
+    <span data-en="Information portal • Not a government website" data-hi="सूचना पोर्टल • यह सरकारी वेबसाइट नहीं है">Information portal • Not a government website</span>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Bharat Job Alert home">
+      <span class="brand-mark">BJA</span>
+      <span><strong>Bharat Job Alert</strong><small data-en="Jobs • Schemes • Education" data-hi="नौकरी • योजनाएँ • शिक्षा">Jobs • Schemes • Education</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#jobs" data-en="Latest Jobs" data-hi="नवीनतम नौकरियाँ">Latest Jobs</a>
+      <a href="#schemes" data-en="Schemes" data-hi="सरकारी योजनाएँ">Schemes</a>
+      <a href="#education" data-en="Education" data-hi="शिक्षा">Education</a>
+      <a href="#updates" data-en="Results & Admit Cards" data-hi="रिजल्ट और एडमिट कार्ड">Results & Admit Cards</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" id="langToggle" type="button">हिंदी</button>
+      <button class="admin-btn" id="adminOpen" type="button" data-en="Admin" data-hi="एडमिन">Admin</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-en="YOUR CAREER & BENEFITS INFORMATION HUB" data-hi="करियर और सरकारी लाभ की जानकारी एक जगह">YOUR CAREER & BENEFITS INFORMATION HUB</span>
+        <h1 data-en="Find your next opportunity." data-hi="अपना अगला अवसर खोजें।">Find your next opportunity.</h1>
+        <p data-en="Explore government job updates, public welfare schemes, scholarships and education information — in one simple place." data-hi="सरकारी नौकरी, जनकल्याण योजनाएँ, छात्रवृत्ति और शिक्षा से जुड़ी जानकारी — एक ही जगह।">Explore government job updates, public welfare schemes, scholarships and education information — in one simple place.</p>
+        <div class="hero-pills">
+          <span>✓ <span data-en="Hindi + English" data-hi="हिंदी + अंग्रेज़ी">Hindi + English</span></span>
+          <span>✓ <span data-en="Mobile friendly" data-hi="मोबाइल फ्रेंडली">Mobile friendly</span></span>
+          <span>✓ <span data-en="Official-source links" data-hi="आधिकारिक स्रोतों के लिंक">Official-source links</span></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card"><span class="hero-card-icon">✦</span><b data-en="Your next step starts here" data-hi="आपका अगला कदम यहाँ से">Your next step starts here</b><small data-en="Jobs • Schemes • Scholarships" data-hi="नौकरी • योजनाएँ • छात्रवृत्ति">Jobs • Schemes • Scholarships</small></div>
+        <div class="floating f1">📋</div><div class="floating f2">🎓</div><div class="floating f3">🏛️</div>
+      </div>
+    </section>
+
+    <section class="search-wrap" aria-label="Search updates">
+      <div class="search-heading">
+        <h2 data-en="What are you looking for?" data-hi="आप क्या खोज रहे हैं?">What are you looking for?</h2>
+        <p data-en="Search jobs, schemes, scholarships and more." data-hi="नौकरी, योजनाएँ, छात्रवृत्ति और अन्य जानकारी खोजें।">Search jobs, schemes, scholarships and more.</p>
+      </div>
+      <div class="searchbar">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search by post, department, scheme or keyword..." aria-label="Search">
+        <button id="searchBtn" type="button" data-en="Search" data-hi="खोजें">Search</button>
+      </div>
+      <div class="quick-search">
+        <span data-en="Popular:" data-hi="लोकप्रिय:">Popular:</span>
+        <button class="chip" data-query="Bihar">Bihar</button>
+        <button class="chip" data-query="Banking">Banking</button>
+        <button class="chip" data-query="Scholarship">Scholarship</button>
+        <button class="chip" data-query="Railway">Railway</button>
+      </div>
+    </section>
+
+    <section class="quick-grid" aria-label="Categories">
+      <a class="quick-card blue" href="#jobs"><span>💼</span><b data-en="Latest Jobs" data-hi="नवीनतम नौकरी">Latest Jobs</b><small data-en="Recruitment updates" data-hi="भर्ती अपडेट">Recruitment updates</small></a>
+      <a class="quick-card green" href="#schemes"><span>🏛️</span><b data-en="Govt. Schemes" data-hi="सरकारी योजनाएँ">Govt. Schemes</b><small data-en="Benefits & eligibility" data-hi="लाभ और पात्रता">Benefits & eligibility</small></a>
+      <a class="quick-card orange" href="#education"><span>🎓</span><b data-en="Scholarships" data-hi="छात्रवृत्ति">Scholarships</b><small data-en="Student support" data-hi="छात्र सहायता">Student support</small></a>
+      <a class="quick-card purple" href="#updates"><span>📝</span><b data-en="Admit Cards" data-hi="एडमिट कार्ड">Admit Cards</b><small data-en="Exam updates" data-hi="परीक्षा अपडेट">Exam updates</small></a>
+    </section>
+
+    <section class="content-section" id="jobs">
+      <div class="section-title">
+        <div><span class="section-kicker" data-en="CAREER OPPORTUNITIES" data-hi="करियर के अवसर">CAREER OPPORTUNITIES</span><h2 data-en="Latest Government Jobs" data-hi="नवीनतम सरकारी नौकरियाँ">Latest Government Jobs</h2></div>
+        <a href="#jobs" class="view-all" data-en="View all ↓" data-hi="सभी देखें ↓">View all ↓</a>
+      </div>
+      <div class="filter-row">
+        <button class="filter active" data-filter="All" data-en="All Jobs" data-hi="सभी नौकरी">All Jobs</button>
+        <button class="filter" data-filter="Bihar">Bihar</button>
+        <button class="filter" data-filter="Central" data-en="Central Govt." data-hi="केंद्र सरकार">Central Govt.</button>
+        <button class="filter" data-filter="Banking" data-en="Banking" data-hi="बैंकिंग">Banking</button>
+        <button class="filter" data-filter="Railway" data-en="Railway" data-hi="रेलवे">Railway</button>
+      </div>
+      <div class="listing-grid" id="jobList"></div>
+    </section>
+
+    <section class="content-section tinted" id="schemes">
+      <div class="section-title">
+        <div><span class="section-kicker" data-en="PUBLIC WELFARE" data-hi="जनकल्याण">PUBLIC WELFARE</span><h2 data-en="Government Schemes" data-hi="सरकारी योजनाएँ">Government Schemes</h2></div>
+        <a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener" class="view-all" data-en="Official scheme finder ↗" data-hi="आधिकारिक योजना खोजें ↗">Official scheme finder ↗</a>
+      </div>
+      <div class="scheme-grid" id="schemeList"></div>
+      <div class="info-note"><b data-en="Please verify eligibility:" data-hi="पात्रता की पुष्टि करें:">Please verify eligibility:</b> <span data-en="Scheme rules, benefits and application dates can change. Always confirm details on the relevant official government portal." data-hi="योजना के नियम, लाभ और आवेदन की तारीखें बदल सकती हैं। संबंधित सरकारी पोर्टल पर जानकारी की पुष्टि अवश्य करें।">Scheme rules, benefits and application dates can change. Always confirm details on the relevant official government portal.</span></div>
+    </section>
+
+    <section class="content-section" id="education">
+      <div class="section-title">
+        <div><span class="section-kicker" data-en="STUDENT CORNER" data-hi="विद्यार्थी कॉर्नर">STUDENT CORNER</span><h2 data-en="Scholarships & Admissions" data-hi="छात्रवृत्ति और प्रवेश">Scholarships & Admissions</h2></div>
+      </div>
+      <div class="education-grid">
+        <a class="education-card" href="https://scholarships.gov.in/" target="_blank" rel="noopener"><span>🎓</span><div><b data-en="National Scholarship Portal" data-hi="राष्ट्रीय छात्रवृत्ति पोर्टल">National Scholarship Portal</b><small data-en="Check central and participating scholarship opportunities." data-hi="केंद्र और भाग लेने वाली छात्रवृत्ति योजनाएँ देखें।">Check central and participating scholarship opportunities.</small></div><i>↗</i></a>
+        <a class="education-card" href="https://www.nta.ac.in/" target="_blank" rel="noopener"><span>📚</span><div><b data-en="Entrance & Exam Updates" data-hi="प्रवेश और परीक्षा अपडेट">Entrance & Exam Updates</b><small data-en="Visit the National Testing Agency for official notices." data-hi="आधिकारिक सूचना के लिए राष्ट्रीय परीक्षा एजेंसी देखें।">Visit the National Testing Agency for official notices.</small></div><i>↗</i></a>
+        <a class="education-card" href="https://www.ncs.gov.in/" target="_blank" rel="noopener"><span>🧭</span><div><b data-en="National Career Service" data-hi="राष्ट्रीय करियर सेवा">National Career Service</b><small data-en="Explore career services and employment resources." data-hi="करियर सेवाएँ और रोजगार संसाधन देखें।">Explore career services and employment resources.</small></div><i>↗</i></a>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="updates">
+      <div class="section-title"><div><span class="section-kicker" data-en="EXAM DESK" data-hi="परीक्षा डेस्क">EXAM DESK</span><h2 data-en="Results, Admit Cards & Answer Keys" data-hi="रिजल्ट, एडमिट कार्ड और उत्तर कुंजी">Results, Admit Cards & Answer Keys</h2></div></div>
+      <div class="update-grid">
+        <a href="https://upsc.gov.in/" target="_blank" rel="noopener"><span>🏅</span><b>UPSC</b><small data-en="Official notices & results" data-hi="आधिकारिक सूचना और परिणाम">Official notices & results</small></a>
+        <a href="https://ssc.gov.in/" target="_blank" rel="noopener"><span>📄</span><b>SSC</b><small data-en="Admit cards & answer keys" data-hi="एडमिट कार्ड और उत्तर कुंजी">Admit cards & answer keys</small></a>
+        <a href="https://bpsc.bihar.gov.in/" target="_blank" rel="noopener"><span>🏛️</span><b>BPSC</b><small data-en="Bihar exam updates" data-hi="बिहार परीक्षा अपडेट">Bihar exam updates</small></a>
+        <a href="https://www.rrbcdg.gov.in/" target="_blank" rel="noopener"><span>🚆</span><b>Railway</b><small data-en="Railway recruitment notices" data-hi="रेलवे भर्ती सूचनाएँ">Railway recruitment notices</small></a>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>🔎</span><b data-en="Verify before you apply" data-hi="आवेदन से पहले जाँचें">Verify before you apply</b><p data-en="Read the official notification carefully." data-hi="आधिकारिक नोटिफिकेशन ध्यान से पढ़ें।">Read the official notification carefully.</p></div>
+      <div><span>🔒</span><b data-en="Stay safe online" data-hi="ऑनलाइन सुरक्षित रहें">Stay safe online</b><p data-en="Never share OTPs or pay unofficial agents." data-hi="OTP साझा न करें और अनधिकृत एजेंट को पैसे न दें।">Never share OTPs or pay unofficial agents.</p></div>
+      <div><span>📢</span><b data-en="Clear information" data-hi="स्पष्ट जानकारी">Clear information</b><p data-en="We aim to make updates easy to understand." data-hi="हम जानकारी को सरल बनाने का प्रयास करते हैं।">We aim to make updates easy to understand.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div><a class="brand footer-brand" href="#"><span class="brand-mark">BJA</span><span><strong>Bharat Job Alert</strong><small data-en="Jobs • Schemes • Education" data-hi="नौकरी • योजनाएँ • शिक्षा">Jobs • Schemes • Education</small></span></a><p data-en="An independent information portal helping people discover jobs, schemes and education opportunities." data-hi="नौकरी, योजनाओं और शिक्षा के अवसरों की जानकारी देने वाला स्वतंत्र पोर्टल।">An independent information portal helping people discover jobs, schemes and education opportunities.</p></div>
+      <div><b data-en="Explore" data-hi="जानकारी">Explore</b><a href="#jobs" data-en="Latest Jobs" data-hi="नौकरियाँ">Latest Jobs</a><a href="#schemes" data-en="Government Schemes" data-hi="सरकारी योजनाएँ">Government Schemes</a><a href="#education" data-en="Scholarships" data-hi="छात्रवृत्ति">Scholarships</a></div>
+      <div><b data-en="Important" data-hi="महत्वपूर्ण">Important</b><a href="https://www.india.gov.in/" target="_blank" rel="noopener">India.gov.in ↗</a><a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener">myScheme ↗</a><a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">NCS ↗</a></div>
+    </div>
+    <div class="disclaimer" data-en="Disclaimer: Bharat Job Alert is an independent private information portal and is not affiliated with any government department. We do not guarantee recruitment or scheme benefits. Always use official notifications and portals for final confirmation." data-hi="अस्वीकरण: Bharat Job Alert एक स्वतंत्र निजी सूचना पोर्टल है और किसी सरकारी विभाग से संबद्ध नहीं है। भर्ती या योजना के लाभ की गारंटी नहीं दी जाती। अंतिम पुष्टि के लिए हमेशा आधिकारिक नोटिफिकेशन और पोर्टल देखें।">Disclaimer: Bharat Job Alert is an independent private information portal and is not affiliated with any government department. We do not guarantee recruitment or scheme benefits. Always use official notifications and portals for final confirmation.</div>
+    <div class="copyright">© <span id="year"></span> Bharat Job Alert. <span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></div>
+  </footer>
+
+  <div class="modal-backdrop" id="adminModal" hidden>
+    <section class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="close-modal" id="adminClose" aria-label="Close">×</button>
+      <span class="section-kicker">SITE OWNER TOOLS</span>
+      <h2 id="adminTitle" data-en="Local Admin Panel" data-hi="लोकल एडमिन पैनल">Local Admin Panel</h2>
+      <p class="admin-warning" data-en="Prototype only: entries are saved in this browser on this device. They are not published to other visitors. Connect a secure backend before public use." data-hi="केवल प्रोटोटाइप: जानकारी इसी डिवाइस के इस ब्राउज़र में सेव होगी। अन्य विज़िटर इसे नहीं देख पाएँगे। सार्वजनिक उपयोग से पहले सुरक्षित बैकएंड जोड़ें।">Prototype only: entries are saved in this browser on this device. They are not published to other visitors. Connect a secure backend before public use.</p>
+      <form id="adminForm">
+        <label><span data-en="Content type" data-hi="जानकारी का प्रकार">Content type</span><select id="itemType"><option value="job">Job</option><option value="scheme">Scheme</option></select></label>
+        <label><span data-en="Title" data-hi="शीर्षक">Title</span><input id="itemTitle" required maxlength="100" placeholder="e.g. Recruitment notification"></label>
+        <label><span data-en="Category / Department" data-hi="श्रेणी / विभाग">Category / Department</span><input id="itemCategory" required maxlength="60" placeholder="e.g. Bihar / Banking"></label>
+        <label><span data-en="Short description" data-hi="संक्षिप्त विवरण">Short description</span><textarea id="itemDescription" required maxlength="220" rows="3"></textarea></label>
+        <label><span data-en="Official notification / information URL" data-hi="आधिकारिक नोटिफिकेशन / जानकारी का URL">Official notification / information URL</span><input id="itemUrl" type="url" placeholder="https://..."></label>
+        <button class="primary-btn" type="submit" data-en="Save to this browser" data-hi="इस ब्राउज़र में सेव करें">Save to this browser</button>
+      </form>
+      <div class="admin-actions"><button id="exportData" type="button" class="secondary-btn" data-en="Export my entries (JSON)" data-hi="अपनी जानकारी एक्सपोर्ट करें (JSON)">Export my entries (JSON)</button><button id="clearData" type="button" class="danger-btn" data-en="Clear local entries" data-hi="लोकल जानकारी हटाएँ">Clear local entries</button></div>
+      <p class="admin-status" id="adminStatus" aria-live="polite"></p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
